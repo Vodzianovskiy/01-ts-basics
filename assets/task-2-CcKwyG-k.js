@@ -1,0 +1,1 @@
+console.log(`Product: ${JSON.stringify({id:1,title:`Tablet`,description:`Compact and fast`})}`);

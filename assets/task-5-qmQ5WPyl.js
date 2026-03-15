@@ -1,0 +1,1 @@
+function e(e){e===`loading`?console.log(`Loading...`):e===`success`?console.log(`Success!`):e===`error`&&console.log(`Something went wrong`)}e(`loading`);

@@ -1,0 +1,1 @@
+console.log(`Name: Alice`),console.log(`Age: 30`),console.log(`Online: true`);

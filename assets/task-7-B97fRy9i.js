@@ -1,0 +1,1 @@
+function e(){return new Promise(e=>{setTimeout(()=>{e(`Hello from TS`)},1e3)})}e().then(e=>console.log(e));

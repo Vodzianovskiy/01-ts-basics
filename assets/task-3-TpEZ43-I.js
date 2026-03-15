@@ -1,0 +1,1 @@
+console.log(`Usernames: ${JSON.stringify([`alice`,`bob`,`charlie`])}`),console.log(`Ratings: ${JSON.stringify([4.5,3.8,5])}`),console.log(`Products: ${JSON.stringify([{id:1,title:`Phone`},{id:2,title:`Laptop`}])}`);

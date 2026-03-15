@@ -1,0 +1,1 @@
+function e(e,t,n){console.log(`Name:`,e),console.log(`Age:`,t),n&&console.log(`Email:`,n)}e(`Alice`,30),e(`Bob`,25,`bob@mail.com`);
