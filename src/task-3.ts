@@ -1,8 +1,7 @@
-const usernames: Array<string> = ["alice", "bob", "charlie"]; //or string[]
+const usernames: string[] = ["alice", "bob", "charlie"];
 
-const ratings: Array<number> = [4.5, 3.8, 5]; // or number[]
+const ratings: number[] = [4.5, 3.8, 5];
 
-//interface
 interface Product {
   id: number;
   title: string;
