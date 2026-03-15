@@ -1,0 +1,282 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: #0a0a0f;
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* ─── APP ─── */
+#app {
+  width: 100%;
+  max-width: 860px;
+}
+
+/* ─── SECTION ─── */
+.main-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* ─── HERO ─── */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.neon-title {
+  font-size: clamp(1.8rem, 5vw, 3.2rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #fff;
+  text-shadow:
+    0 0 10px #00f0ff,
+    0 0 30px #00f0ff,
+    0 0 60px #00f0ff;
+}
+
+.neon-title span {
+  color: #00f0ff;
+  text-shadow:
+    0 0 10px #00f0ff,
+    0 0 40px #00f0ff,
+    0 0 80px #00f0ff;
+}
+
+.neon-subtitle {
+  font-size: clamp(0.7rem, 2vw, 0.95rem);
+  color: #666;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.neon-line {
+  width: 180px;
+  height: 2px;
+  background: #00f0ff;
+  border-radius: 999px;
+  box-shadow:
+    0 0 8px #00f0ff,
+    0 0 20px #00f0ff;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    width: 180px;
+  }
+  50% {
+    opacity: 0.3;
+    width: 80px;
+  }
+}
+
+/* ─── CONSOLE BOX ─── */
+.console-box {
+  width: 100%;
+  border: 1px solid #00f0ff33;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 0 24px #00f0ff18,
+    0 0 60px #00f0ff0a;
+}
+
+/* ─── CONSOLE HEADER ─── */
+.console-header {
+  background: #111118;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #00f0ff1a;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot.red {
+  background: #ff5f57;
+}
+.dot.yellow {
+  background: #febc2e;
+}
+.dot.green {
+  background: #28c840;
+}
+
+.console-title {
+  margin-left: 8px;
+  font-size: 0.7rem;
+  color: #444;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ─── CONSOLE BODY ─── */
+.console-body {
+  background: #0d0d14;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: "Courier New", monospace;
+  font-size: clamp(0.75rem, 2vw, 0.9rem);
+  min-height: 80px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+.console-body::-webkit-scrollbar {
+  width: 6px;
+}
+.console-body::-webkit-scrollbar-track {
+  background: #0d0d14;
+}
+.console-body::-webkit-scrollbar-thumb {
+  background: #00f0ff44;
+  border-radius: 999px;
+}
+.console-body::-webkit-scrollbar-thumb:hover {
+  background: #00f0ff88;
+}
+
+/* ─── CONSOLE LINE ─── */
+.console-line {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 2px 0;
+  border-bottom: 1px solid #ffffff06;
+}
+
+.console-line:last-child {
+  border-bottom: none;
+}
+
+.line-num {
+  color: #2a2a3a;
+  min-width: 28px;
+  text-align: right;
+  user-select: none;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+
+.line-text {
+  color: #00f0ff;
+  text-shadow: 0 0 6px #00f0ff66;
+  word-break: break-word;
+  line-height: 1.6;
+}
+
+/* ─── TABLET (max 768px) ─── */
+@media (max-width: 768px) {
+  body {
+    padding: 30px 16px;
+  }
+
+  .main-section {
+    gap: 36px;
+  }
+
+  .neon-title {
+    letter-spacing: 2px;
+  }
+
+  .console-body {
+    padding: 16px 12px;
+    max-height: 60vh;
+  }
+
+  .console-line {
+    gap: 10px;
+  }
+
+  .line-num {
+    min-width: 22px;
+  }
+}
+
+/* ─── MOBILE (max 480px) ─── */
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .main-section {
+    gap: 28px;
+  }
+
+  .neon-line {
+    width: 120px;
+  }
+
+  @keyframes pulse {
+    0%,
+    100% {
+      opacity: 1;
+      width: 120px;
+    }
+    50% {
+      opacity: 0.3;
+      width: 60px;
+    }
+  }
+
+  .console-box {
+    border-radius: 10px;
+  }
+
+  .console-header {
+    padding: 10px 12px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .console-body {
+    padding: 12px 10px;
+    gap: 6px;
+    max-height: 55vh;
+  }
+
+  .console-line {
+    gap: 8px;
+  }
+
+  .line-num {
+    min-width: 18px;
+    font-size: 0.7rem;
+  }
+}
